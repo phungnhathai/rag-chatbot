@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Cover Quotes</string>
+    <string name="widget_name">Quote</string>
+    <string name="widget_description">Hiện quote trên màn hình chính hoặc màn hình ngoài. Chạm để đổi.</string>
+</resources>
